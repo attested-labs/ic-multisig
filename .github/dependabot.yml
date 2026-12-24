@@ -19,6 +19,8 @@
 version: 2
 updates:
   - package-ecosystem: cargo
+    assignees:
+      - DrJesseGlass
     directory: /
     schedule:
       interval: weekly
@@ -57,6 +59,8 @@ updates:
 
   # The workflow's actions.
   - package-ecosystem: github-actions
+    assignees:
+      - DrJesseGlass
     directory: /
     schedule:
       interval: monthly
